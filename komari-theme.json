@@ -1,0 +1,211 @@
+{
+  "name": "Komari Liquid Glass",
+  "short": "LiquidGlass",
+  "description": "苹果 Liquid Glass 毛玻璃主题 for Komari Monitor · Sonoma 渐变壁纸 + 半透明玻璃卡片 + SF 字体与系统蓝 #0A84FF 强调",
+  "version": "1.0.0",
+  "author": "Nekomini",
+  "url": "https://github.com/nekomini88/komari-theme-liquid-glass",
+  "preview": "dist/assets/preview.webp",
+  "configuration": {
+    "type": "managed",
+    "name": {
+      "en": "Liquid Glass Theme Settings",
+      "zh-CN": "Liquid Glass 主题设置",
+      "ja": "Liquid Glass テーマ設定"
+    },
+    "data": [
+      {
+        "name": {
+          "en": "Appearance & Layout",
+          "zh-CN": "外观与布局",
+          "ja": "外観とレイアウト"
+        },
+        "type": "title"
+      },
+      {
+        "key": "appearanceDefault",
+        "type": "select",
+        "options": "system,light,dark",
+        "default": "system",
+        "name": {
+          "en": "Default Appearance",
+          "zh-CN": "默认深浅色",
+          "ja": "デフォルトの外観"
+        },
+        "help": {
+          "en": "Follow system appearance, or force light / dark for first-time visitors.",
+          "zh-CN": "跟随系统深浅色，或为首次访问者固定浅色 / 深色；顶部仍有手动切换。",
+          "ja": "システムの外観に従うか、初回訪問者向けにライト / ダークを固定します。"
+        }
+      },
+      {
+        "key": "defaultViewMode",
+        "type": "select",
+        "options": "grid,table",
+        "default": "grid",
+        "name": {
+          "en": "Default View",
+          "zh-CN": "默认视图",
+          "ja": "デフォルト表示"
+        },
+        "help": {
+          "en": "Default presentation for the server list when no local preference exists.",
+          "zh-CN": "访客没有本地偏好时的服务器列表默认视图（玻璃卡片网格 / 表格）。",
+          "ja": "ローカル設定がない場合のサーバー一覧の既定表示です。"
+        }
+      },
+      {
+        "key": "mainContentWidth",
+        "type": "number",
+        "default": 100,
+        "name": {
+          "en": "Main Content Max Width",
+          "zh-CN": "主要内容宽度",
+          "ja": "メインコンテンツの最大幅"
+        },
+        "help": {
+          "en": "Max width as a percentage of viewport width (vw); 100 = full width, capped at 1440px.",
+          "zh-CN": "最大宽度，单位为视口宽度的百分比（vw）；100 为全宽（最大 1440px）。",
+          "ja": "ビューポート幅に対するパーセント（vw）です。100 で最大幅（1440px 上限）。"
+        }
+      },
+      {
+        "key": "showIpTagsInCard",
+        "type": "switch",
+        "default": true,
+        "name": {
+          "en": "Show IP Tags in Card",
+          "zh-CN": "卡片显示 IP 标签",
+          "ja": "カードに IP タグを表示"
+        },
+        "help": {
+          "en": "Show IPv4/IPv6 partial address tags in the server list.",
+          "zh-CN": "在服务器列表中显示 IPv4/IPv6 部分地址标签（需在面板设置中开启向访客显示部分 IP）。",
+          "ja": "サーバー一覧に IPv4/IPv6 の部分アドレスを表示します。"
+        }
+      },
+      {
+        "key": "showServerListInDetails",
+        "type": "switch",
+        "default": true,
+        "name": {
+          "en": "Show Server List in Details",
+          "zh-CN": "详情页显示服务器列表",
+          "ja": "詳細ページにサーバー一覧を表示"
+        },
+        "help": {
+          "en": "Show the glass server sidebar in the detail view on desktop.",
+          "zh-CN": "在桌面端详情页左侧显示玻璃服务器列表侧栏。",
+          "ja": "デスクトップの詳細ページにサーバー一覧のサイドバーを表示します。"
+        }
+      },
+      {
+        "key": "offlineServerPosition",
+        "type": "select",
+        "options": "First,Keep,Last",
+        "default": "Last",
+        "name": {
+          "en": "Offline Server Position",
+          "zh-CN": "离线节点位置",
+          "ja": "オフラインサーバーの位置"
+        },
+        "help": {
+          "en": "First: offline first; Keep: weight order; Last: offline servers last.",
+          "zh-CN": "First：离线排最前；Keep：按权重不区分在线；Last：离线排最后。",
+          "ja": "First: オフラインが先頭、Keep: 重み順、Last: オフラインを末尾。"
+        }
+      },
+      {
+        "name": {
+          "en": "Glass & Wallpaper",
+          "zh-CN": "玻璃与壁纸",
+          "ja": "ガラスと壁紙"
+        },
+        "type": "title"
+      },
+      {
+        "key": "wallpaperEnabled",
+        "type": "switch",
+        "default": true,
+        "name": {
+          "en": "Show Wallpaper",
+          "zh-CN": "显示壁纸",
+          "ja": "壁紙を表示"
+        },
+        "help": {
+          "en": "Use the bundled Sonoma gradient wallpaper, or a custom URL if set. Off uses a soft gradient fallback.",
+          "zh-CN": "开启使用内置 Sonoma 渐变壁纸（也可填自定义 URL）；关闭后使用柔和渐变底色。",
+          "ja": "内蔵の Sonoma グラデーション壁紙を使用します。オフにするとソフトなグラデーションになります。"
+        }
+      },
+      {
+        "key": "backgroundImageUrlDesktop",
+        "type": "string",
+        "default": "",
+        "name": {
+          "en": "Custom Wallpaper URL (Desktop)",
+          "zh-CN": "自定义壁纸 URL（桌面）",
+          "ja": "カスタム壁紙 URL（デスクトップ）"
+        },
+        "help": {
+          "en": "Optional custom desktop wallpaper URL; takes priority over the bundled wallpaper when wallpaper is enabled.",
+          "zh-CN": "可选自定义桌面壁纸 URL；壁纸开启时优先于内置壁纸。",
+          "ja": "デスクトップ用のカスタム壁紙 URL（任意）。壁紙が有効な場合、内蔵壁紙より優先されます。"
+        }
+      },
+      {
+        "key": "backgroundImageUrlMobile",
+        "type": "string",
+        "default": "",
+        "name": {
+          "en": "Custom Wallpaper URL (Mobile)",
+          "zh-CN": "自定义壁纸 URL（移动端）",
+          "ja": "カスタム壁紙 URL（モバイル）"
+        },
+        "help": {
+          "en": "Optional custom mobile wallpaper URL; empty falls back to desktop wallpaper.",
+          "zh-CN": "可选自定义移动端壁纸 URL；留空则使用桌面壁纸。",
+          "ja": "モバイル用のカスタム壁紙 URL（任意）。空の場合はデスクトップ壁紙を使用します。"
+        }
+      },
+      {
+        "key": "glassBlur",
+        "type": "number",
+        "default": 28,
+        "name": {
+          "en": "Glass Blur Strength",
+          "zh-CN": "毛玻璃模糊强度",
+          "ja": "ガラスのぼかし強さ"
+        },
+        "help": {
+          "en": "Backdrop blur radius in px (0-40); default 28px. 0 disables blur.",
+          "zh-CN": "背景模糊半径（px，范围 0-40），默认 28；0 为关闭模糊。",
+          "ja": "背景ぼかしの半径（px、0～40）。既定は 28、0 で無効。"
+        }
+      },
+      {
+        "name": {
+          "en": "Footer",
+          "zh-CN": "页脚",
+          "ja": "フッター"
+        },
+        "type": "title"
+      },
+      {
+        "key": "customFooterHtml",
+        "type": "richtext",
+        "default": "",
+        "name": {
+          "en": "Custom Footer HTML",
+          "zh-CN": "自定义页脚 HTML",
+          "ja": "カスタムフッター HTML"
+        },
+        "help": {
+          "en": "Optional HTML shown above the Powered by Komari Monitor line.",
+          "zh-CN": "可选页脚 HTML，显示在 Powered by Komari Monitor 上方。",
+          "ja": "Powered by Komari Monitor の上に表示する任意の HTML です。"
+        }
+      }
+    ]
+  }
+}
